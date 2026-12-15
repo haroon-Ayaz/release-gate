@@ -1,16 +1,14 @@
 # release-gate
 
-Nothing reaches the shop floor until the drawing, the cutting list and the CNC program agree — with each other and with the tools that will cut it.
+release-gate checks a bespoke joinery job before it's released to the shop floor. It reads the DXF drawings, the cutting list and the G-code, and stops the job if they don't match each other or the material and tool data they'll be cut with.
 
-release-gate reads the DXF drawing, the BOM and the G-code for a bespoke joinery job, and blocks the job when they disagree. The jobs come from a parametric cabinet builder, so every injected fault has ground truth and every result can be scored.
+The test jobs come from a cabinet generator I wrote, so I know exactly which faults are in each job and can score the checker properly.
 
-**It doesn't cry wolf.** Zero of 180 clean and benign jobs were blocked. Zero were even warned. Rounding within tolerance, reordered BOM rows and renamed layers all sail through.
+On 180 jobs with nothing wrong (including ones with small rounding differences, reordered BOM rows and renamed DXF layers) it blocked none and raised no warnings.
 
-**Cross-checking is the whole game.** Across 13 fault types, the cross-file checker caught 260 of 260 single faults. Checking each file alone caught 63 of 260. That is about four times the catch rate, a gap of +75.8 points.
+Comparing the files against each other is what makes it work. Across 13 kinds of fault, it caught all 260 faulty jobs. Checking each file on its own caught 63. Most mistakes don't show up inside a single file: a drawing with the wrong length still looks fine until you put it next to the cutting list.
 
-A drawing that disagrees with the cutting list is perfectly consistent with itself.
-
-**It checks against reality, not just paperwork.** A unit error that hits one part in all three files, consistently, was caught 20 times out of 20. We expected this one to slip through. It doesn't, because a 5 mm drill cannot make a 0.197 mm hole. The tool library is a source of truth that an export bug cannot rescale.
+It also caught a case I expected it to miss: one part converted from mm to inches by mistake in all three files at once, so the files still agree with each other. It caught all 20 of those, because the holes came out at 0.197 mm and there's no drill that size in the tool librar
 
 <table>
 <tr>
