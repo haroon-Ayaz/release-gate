@@ -1,0 +1,44 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: release_gate
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/release_gate
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -e ".[dev,dashboard,llm]"
+      - name: Initialise database
+        run: release-gate db-init
+      - name: Tests
+        run: pytest -q
+      - name: Evaluation (synthetic corpus)
+        run: release-gate eval --rebuild
+      - name: Regression gate
+        run: python -m release_gate.eval.gate eval/results.json
+      - name: Generate sample jobs
+        run: release-gate generate --out /tmp/jobs --n 3 --seed 1
+      - name: Check sample job
+        run: release-gate check /tmp/jobs/J001

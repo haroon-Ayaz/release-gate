@@ -1,0 +1,13 @@
+# Checker tolerances (all millimetres unless noted). Rules read these; none are hard-coded.
+dim_tol_mm: 0.5             # R01, R05: drawing/BOM dimension and thickness agreement
+warn_fraction: 0.5          # R01, R09: deviation above this fraction of tolerance is a warning
+hole_pos_tol_mm: 0.3        # R09, R10, R11: drawing hole to drill hit matching radius
+depth_tol_mm: 0.2           # R10: drill depth vs drawing depth
+toolpath_tol_mm: 0.5        # R08, R12: router path vs outline + router radius
+spoilboard_allowance_mm: 1.0  # R12: router may cut thickness + this allowance
+diameter_tol_mm: 0.05       # R11: drill diameter vs drawn hole diameter
+angle_tol_deg: 5.0          # R07: grain angle classification tolerance (degrees)
+layer_aliases:              # benign DXF layer-name variants accepted by the adapters
+  OUTLINE: [PROFILE, CUT_OUTER]
+  DRILL_: [BORE_]
+  EDGE_: [EDGEBAND_]

@@ -1,0 +1,969 @@
+{
+  "corpus": {
+    "dir": "eval/corpus",
+    "seed": 2026,
+    "jobs": 640,
+    "counts_by_category": {
+      "clean": 120,
+      "benign": 60,
+      "fault": 360,
+      "multi_fault": 40,
+      "held_out": 30,
+      "held_out_any": 30
+    },
+    "injector_retries": {
+      "twin_swap": 19
+    }
+  },
+  "false_block": {
+    "clean_benign": {
+      "cross": {
+        "num": 0,
+        "den": 180,
+        "rate": 0.0
+      },
+      "single": {
+        "num": 0,
+        "den": 180,
+        "rate": 0.0
+      }
+    },
+    "by_benign_type": {
+      "layer_aliases": {
+        "cross": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "single": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        }
+      },
+      "reordered_bom_rows": {
+        "cross": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "single": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        }
+      },
+      "rounding_within_tolerance": {
+        "cross": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "single": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        }
+      }
+    },
+    "clean_only": {
+      "cross": {
+        "num": 0,
+        "den": 120,
+        "rate": 0.0
+      },
+      "single": {
+        "num": 0,
+        "den": 120,
+        "rate": 0.0
+      }
+    }
+  },
+  "single_faults": {
+    "overall": {
+      "cross": {
+        "num": 260,
+        "den": 260,
+        "rate": 1.0
+      },
+      "single": {
+        "num": 63,
+        "den": 260,
+        "rate": 0.2423076923076923
+      }
+    },
+    "by_type": {
+      "drill_through_blind": {
+        "n": 20,
+        "cross_detected": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "cross_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "single_detected": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "single_localised": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "feature_n": 20,
+        "cross_feature_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        }
+      },
+      "duplicated_part": {
+        "n": 20,
+        "cross_detected": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "cross_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "single_detected": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "single_localised": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "feature_n": 0,
+        "cross_feature_localised": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        }
+      },
+      "missing_part": {
+        "n": 20,
+        "cross_detected": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "cross_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "single_detected": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "single_localised": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "feature_n": 0,
+        "cross_feature_localised": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        }
+      },
+      "moved_hole": {
+        "n": 20,
+        "cross_detected": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "cross_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "single_detected": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "single_localised": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "feature_n": 20,
+        "cross_feature_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        }
+      },
+      "part_larger_than_sheet": {
+        "n": 20,
+        "cross_detected": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "cross_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "single_detected": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "single_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "feature_n": 0,
+        "cross_feature_localised": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        }
+      },
+      "rotated_grain": {
+        "n": 20,
+        "cross_detected": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "cross_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "single_detected": {
+          "num": 1,
+          "den": 20,
+          "rate": 0.05
+        },
+        "single_localised": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "feature_n": 0,
+        "cross_feature_localised": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        }
+      },
+      "stale_revision": {
+        "n": 20,
+        "cross_detected": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "cross_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "single_detected": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "single_localised": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "feature_n": 0,
+        "cross_feature_localised": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        }
+      },
+      "toolpath_off_part": {
+        "n": 20,
+        "cross_detected": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "cross_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "single_detected": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "single_localised": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "feature_n": 0,
+        "cross_feature_localised": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        }
+      },
+      "transposed_digit": {
+        "n": 20,
+        "cross_detected": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "cross_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "single_detected": {
+          "num": 2,
+          "den": 20,
+          "rate": 0.1
+        },
+        "single_localised": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "feature_n": 20,
+        "cross_feature_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        }
+      },
+      "unit_error": {
+        "n": 20,
+        "cross_detected": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "cross_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "single_detected": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "single_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "feature_n": 0,
+        "cross_feature_localised": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        }
+      },
+      "wrong_edging": {
+        "n": 20,
+        "cross_detected": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "cross_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "single_detected": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "single_localised": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "feature_n": 20,
+        "cross_feature_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        }
+      },
+      "wrong_thickness": {
+        "n": 20,
+        "cross_detected": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "cross_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "single_detected": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "single_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "feature_n": 0,
+        "cross_feature_localised": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        }
+      },
+      "wrong_tool": {
+        "n": 20,
+        "cross_detected": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "cross_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        },
+        "single_detected": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "single_localised": {
+          "num": 0,
+          "den": 20,
+          "rate": 0.0
+        },
+        "feature_n": 20,
+        "cross_feature_localised": {
+          "num": 20,
+          "den": 20,
+          "rate": 1.0
+        }
+      }
+    },
+    "cross_vs_single": {
+      "gap_pp": 75.76923076923077,
+      "more_caught_by_cross": [
+        "drill_through_blind",
+        "duplicated_part",
+        "missing_part",
+        "moved_hole",
+        "rotated_grain",
+        "stale_revision",
+        "toolpath_off_part",
+        "transposed_digit",
+        "wrong_edging",
+        "wrong_tool"
+      ],
+      "more_caught_by_single": []
+    }
+  },
+  "held_out": {
+    "n": 30,
+    "detected": {
+      "cross": {
+        "num": 30,
+        "den": 30,
+        "rate": 1.0
+      },
+      "single": {
+        "num": 0,
+        "den": 30,
+        "rate": 0.0
+      }
+    },
+    "localised": {
+      "cross": {
+        "num": 30,
+        "den": 30,
+        "rate": 1.0
+      },
+      "single": {
+        "num": 0,
+        "den": 30,
+        "rate": 0.0
+      }
+    },
+    "rules_fired": {
+      "R09": 288
+    },
+    "jobs_with_no_finding": 0,
+    "twin_census": {
+      "clean_jobs": 120,
+      "pairs": 428,
+      "identical_hole_patterns": {
+        "num": 346,
+        "den": 428,
+        "rate": 0.8084112149532711
+      },
+      "differing_hole_patterns": {
+        "num": 82,
+        "den": 428,
+        "rate": 0.19158878504672897
+      },
+      "clean_jobs_with_differing_pair": {
+        "num": 82,
+        "den": 120,
+        "rate": 0.6833333333333333
+      }
+    }
+  },
+  "held_out_any": {
+    "n": 30,
+    "detected": {
+      "cross": {
+        "num": 4,
+        "den": 30,
+        "rate": 0.13333333333333333
+      },
+      "single": {
+        "num": 0,
+        "den": 30,
+        "rate": 0.0
+      }
+    },
+    "pairs_identical": 26,
+    "pairs_differing": 4,
+    "detected_identical": {
+      "cross": {
+        "num": 0,
+        "den": 26,
+        "rate": 0.0
+      },
+      "single": {
+        "num": 0,
+        "den": 26,
+        "rate": 0.0
+      }
+    },
+    "detected_differing": {
+      "cross": {
+        "num": 4,
+        "den": 4,
+        "rate": 1.0
+      },
+      "single": {
+        "num": 0,
+        "den": 4,
+        "rate": 0.0
+      }
+    },
+    "rules_fired": {
+      "R09": 48
+    }
+  },
+  "warnings": {
+    "cross_by_category": {
+      "benign": {
+        "jobs_with_warn": {
+          "num": 0,
+          "den": 60,
+          "rate": 0.0
+        },
+        "total_warns": 0
+      },
+      "clean": {
+        "jobs_with_warn": {
+          "num": 0,
+          "den": 120,
+          "rate": 0.0
+        },
+        "total_warns": 0
+      },
+      "fault": {
+        "jobs_with_warn": {
+          "num": 20,
+          "den": 360,
+          "rate": 0.05555555555555555
+        },
+        "total_warns": 20
+      },
+      "held_out": {
+        "jobs_with_warn": {
+          "num": 0,
+          "den": 30,
+          "rate": 0.0
+        },
+        "total_warns": 0
+      },
+      "held_out_any": {
+        "jobs_with_warn": {
+          "num": 0,
+          "den": 30,
+          "rate": 0.0
+        },
+        "total_warns": 0
+      },
+      "multi_fault": {
+        "jobs_with_warn": {
+          "num": 0,
+          "den": 40,
+          "rate": 0.0
+        },
+        "total_warns": 0
+      }
+    },
+    "clean_benign_warned": {
+      "num": 0,
+      "den": 180,
+      "rate": 0.0
+    },
+    "moved_hole_inside_tol": {
+      "passed": {
+        "num": 20,
+        "den": 20,
+        "rate": 1.0
+      },
+      "warned": {
+        "num": 20,
+        "den": 20,
+        "rate": 1.0
+      }
+    }
+  },
+  "systemic_unit_error": {
+    "n": 20,
+    "detected": {
+      "cross": {
+        "num": 20,
+        "den": 20,
+        "rate": 1.0
+      },
+      "single": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      }
+    },
+    "rules_fired": {
+      "cross": {
+        "R08": 20,
+        "R11": 463
+      },
+      "single": {}
+    }
+  },
+  "multi_fault": {
+    "jobs": 40,
+    "injected_faults": 100,
+    "job_detected": {
+      "cross": {
+        "num": 40,
+        "den": 40,
+        "rate": 1.0
+      },
+      "single": {
+        "num": 22,
+        "den": 40,
+        "rate": 0.55
+      }
+    },
+    "fault_localised": {
+      "cross": {
+        "num": 100,
+        "den": 100,
+        "rate": 1.0
+      },
+      "single": {
+        "num": 23,
+        "den": 100,
+        "rate": 0.23
+      }
+    },
+    "faults_per_job": {
+      "2": 20,
+      "3": 20
+    }
+  },
+  "hard_cases": {
+    "moved_hole_inside_tol": {
+      "n": 20,
+      "expected": "pass",
+      "cross_flagged": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      },
+      "cross_passed": {
+        "num": 20,
+        "den": 20,
+        "rate": 1.0
+      },
+      "cross_localised": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      },
+      "single_flagged": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      },
+      "single_passed": {
+        "num": 20,
+        "den": 20,
+        "rate": 1.0
+      },
+      "single_localised": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      }
+    },
+    "moved_hole_just_outside_tol": {
+      "n": 20,
+      "expected": "flag, R09",
+      "cross_flagged": {
+        "num": 20,
+        "den": 20,
+        "rate": 1.0
+      },
+      "cross_passed": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      },
+      "cross_localised": {
+        "num": 20,
+        "den": 20,
+        "rate": 1.0
+      },
+      "single_flagged": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      },
+      "single_passed": {
+        "num": 20,
+        "den": 20,
+        "rate": 1.0
+      },
+      "single_localised": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      }
+    },
+    "stale_label_unchanged_content": {
+      "n": 20,
+      "expected": "flag, R14",
+      "cross_flagged": {
+        "num": 20,
+        "den": 20,
+        "rate": 1.0
+      },
+      "cross_passed": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      },
+      "cross_localised": {
+        "num": 20,
+        "den": 20,
+        "rate": 1.0
+      },
+      "single_flagged": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      },
+      "single_passed": {
+        "num": 20,
+        "den": 20,
+        "rate": 1.0
+      },
+      "single_localised": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      }
+    },
+    "unit_error_plausible": {
+      "n": 20,
+      "expected": "flag, R01",
+      "cross_flagged": {
+        "num": 20,
+        "den": 20,
+        "rate": 1.0
+      },
+      "cross_passed": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      },
+      "cross_localised": {
+        "num": 20,
+        "den": 20,
+        "rate": 1.0
+      },
+      "single_flagged": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      },
+      "single_passed": {
+        "num": 20,
+        "den": 20,
+        "rate": 1.0
+      },
+      "single_localised": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      }
+    },
+    "systemic_unit_error": {
+      "n": 20,
+      "expected": "measure",
+      "cross_flagged": {
+        "num": 20,
+        "den": 20,
+        "rate": 1.0
+      },
+      "cross_passed": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      },
+      "cross_localised": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      },
+      "single_flagged": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      },
+      "single_passed": {
+        "num": 20,
+        "den": 20,
+        "rate": 1.0
+      },
+      "single_localised": {
+        "num": 0,
+        "den": 20,
+        "rate": 0.0
+      }
+    }
+  },
+  "runtime_ms": {
+    "jobs": 640,
+    "load_ms_mean": 50.85040700468664,
+    "cross_check_ms_mean": 4.397330195315696,
+    "single_check_ms_mean": 0.08757664531149345,
+    "load_plus_cross_ms_mean": 55.247737200002334
+  },
+  "headline": {
+    "false_block_rate": {
+      "cross": {
+        "num": 0,
+        "den": 180,
+        "rate": 0.0
+      },
+      "single": {
+        "num": 0,
+        "den": 180,
+        "rate": 0.0
+      }
+    },
+    "cross_vs_single_gap_pp": 75.76923076923077,
+    "held_out_detected": {
+      "cross": {
+        "num": 30,
+        "den": 30,
+        "rate": 1.0
+      },
+      "single": {
+        "num": 0,
+        "den": 30,
+        "rate": 0.0
+      }
+    },
+    "held_out_any_detected": {
+      "cross": {
+        "num": 4,
+        "den": 30,
+        "rate": 0.13333333333333333
+      },
+      "single": {
+        "num": 0,
+        "den": 30,
+        "rate": 0.0
+      }
+    },
+    "single_fault_detected": {
+      "cross": {
+        "num": 260,
+        "den": 260,
+        "rate": 1.0
+      },
+      "single": {
+        "num": 63,
+        "den": 260,
+        "rate": 0.2423076923076923
+      }
+    },
+    "multi_fault_job_detected": {
+      "cross": {
+        "num": 40,
+        "den": 40,
+        "rate": 1.0
+      },
+      "single": {
+        "num": 22,
+        "den": 40,
+        "rate": 0.55
+      }
+    }
+  },
+  "db": {
+    "cross_runs_recorded": 640,
+    "first_run_id": 1,
+    "last_run_id": 640,
+    "db_size_mb": 16.061545372009277
+  },
+  "performance": {
+    "api": {
+      "endpoint": "POST /check (mode cross), FastAPI TestClient, in-process",
+      "requests": 120,
+      "status_codes": {
+        "200": 120
+      },
+      "runs_recorded_in_db": 120,
+      "mean_ms": 85.57919543333317,
+      "p50_ms": 79.37796500004879,
+      "p95_ms": 115.5851219999704
+    }
+  }
+}

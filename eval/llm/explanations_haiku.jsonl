@@ -1,0 +1,112 @@
+{"id": 0, "text": "Part E0356-P06 has an outline length of 799 mm on the drawing but 979 mm in the BOM, a difference of 180.00 mm. Compare the drawing dimension with the BOM and confirm the correct size before cutting."}
+{"id": 1, "text": "Part E0577-P03 measures 335 mm on the drawing but 13.2 mm in the BOM, a difference of 321.80 mm. Check which length is right and correct the drawing or BOM before cutting."}
+{"id": 2, "text": "Part E0589-P03 measures 892 mm on the drawing but 35.1 mm in the BOM, a difference of 856.90 mm. Check which length is right and correct the drawing or BOM before cutting."}
+{"id": 3, "text": "Part E0354-P02 has an outline length of 1230 mm on the drawing but 1203 mm in the BOM, a difference of 27.00 mm. Compare the drawing dimension with the BOM and confirm the correct size before cutting."}
+{"id": 4, "text": "Part E0571-P01 has an outline length of 2129 mm on the drawing but 83.8 mm in the BOM, a difference of 2045.20 mm. Check which length is right and correct the drawing or BOM before cutting."}
+{"id": 5, "text": "Part E0585-P08 has an outline width of 233 mm on the drawing but 9.2 mm in the BOM, a difference of 223.80 mm. Compare the drawing width with the BOM and confirm the correct size before cutting."}
+{"id": 6, "text": "Part E0576-P01 has an outline length of 1577 mm on the drawing but 62.1 mm in the BOM, a difference of 1514.90 mm. Check which length is right and correct the drawing or BOM before cutting."}
+{"id": 7, "text": "Part E0576-P01 has an outline width of 482 mm on the drawing but 19 mm in the BOM, a difference of 463.00 mm. Compare the drawing width with the BOM and confirm the correct size before cutting."}
+{"id": 8, "text": "Part E0238-P10 is on the drawing and G-code but missing from the BOM. Add the part to the BOM or confirm it is not meant for this job before going further."}
+{"id": 9, "text": "Part E0234-P05 is on the drawing and BOM but missing from the G-code. Ask the programmer to add it or confirm it is not needed before running the job."}
+{"id": 10, "text": "Part E0239-P06 is on the drawing and G-code but missing from the BOM. Add the part to the BOM or confirm it is not meant for this job before going further."}
+{"id": 11, "text": "Part E0474-P08 is in the BOM and G-code but missing from the drawing files. Locate the drawing for this part before cutting."}
+{"id": 12, "text": "Part E0236-P02 is on the drawing and BOM but missing from the G-code. Ask the programmer to add it or confirm it is not needed before running the job."}
+{"id": 13, "text": "Part E0466-P08 is on the drawing and BOM but missing from the G-code. Ask the programmer to add it or confirm it is not needed before running the job."}
+{"id": 14, "text": "Part E0235-P01 is on the drawing and BOM but missing from the G-code. Ask the programmer to add it or confirm it is not needed before running the job."}
+{"id": 15, "text": "Part E0228-P05 is on the drawing and G-code but missing from the BOM. Add the part to the BOM or confirm it is not meant for this job before going further."}
+{"id": 16, "text": "Part E0201-P07 appears on two rows of the BOM. Remove the duplicate row or confirm the quantity before ordering material or cutting."}
+{"id": 17, "text": "Part E0220-P04 appears on two rows of the BOM. Remove the duplicate row or confirm the quantity before ordering material or cutting."}
+{"id": 18, "text": "Part E0203-P01 appears on two rows of the BOM. Remove the duplicate row or confirm the quantity before ordering material or cutting."}
+{"id": 19, "text": "Part E0204-P04 appears on two rows of the BOM. Remove the duplicate row or confirm the quantity before ordering material or cutting."}
+{"id": 20, "text": "Part E0210-P08 appears on two rows of the BOM. Remove the duplicate row or confirm the quantity before ordering material or cutting."}
+{"id": 21, "text": "Part E0466-P02 appears on two rows of the BOM. Remove the duplicate row or confirm the quantity before ordering material or cutting."}
+{"id": 22, "text": "Part E0215-P08 appears on two rows of the BOM. Remove the duplicate row or confirm the quantity before ordering material or cutting."}
+{"id": 23, "text": "Part E0473-P03 appears on two rows of the BOM. Remove the duplicate row or confirm the quantity before ordering material or cutting."}
+{"id": 24, "text": "Part E0458-P06 is listed in the BOM as 20 mm thick, but the material MFC18-OAK is 18 mm. Check the sheet material and thickness before cutting."}
+{"id": 25, "text": "Part E0475-P08 is listed in the BOM as 13 mm thick, but the material PLY15-BIR is 15 mm. Check the sheet material and thickness before cutting."}
+{"id": 26, "text": "Part E0445-P05 is listed in the BOM as 1 mm thick, but the material HDF3 is 3 mm. Check the sheet material and thickness before cutting."}
+{"id": 27, "text": "Part E0416-P01 is listed in the BOM as 20 mm thick, but the material MDF18 is 18 mm. Check the sheet material and thickness before cutting."}
+{"id": 28, "text": "Part E0470-P07 is listed in the BOM as 16 mm thick, but the material MFC18-OAK is 18 mm. Check the sheet material and thickness before cutting."}
+{"id": 29, "text": "Part E0411-P04 is listed in the BOM as 17 mm thick, but the material PLY15-BIR is 15 mm. Check the sheet material and thickness before cutting."}
+{"id": 30, "text": "Part E0407-P03 is listed in the BOM as 13 mm thick, but the material PLY15-BIR is 15 mm. Check the sheet material and thickness before cutting."}
+{"id": 31, "text": "Part E0413-P04 is listed in the BOM as 20 mm thick, but the material MDF18 is 18 mm. Check the sheet material and thickness before cutting."}
+{"id": 32, "text": "Part E0269-P06 is 2490 x 582 mm, which does not fit the listed MDF18 sheet of 2440 x 1220 mm. Re-nest the part or check the chosen sheet before cutting."}
+{"id": 33, "text": "Part E0272-P04 is 2490 x 502 mm, which does not fit the listed PLY15-BIR sheet of 2440 x 1220 mm. Re-nest the part or check the chosen sheet before cutting."}
+{"id": 34, "text": "Part E0478-P04 is 2850 x 526 mm, which does not fit the listed MFC18-WHT sheet of 2800 x 2070 mm. Re-nest the part or check the chosen sheet before cutting."}
+{"id": 35, "text": "Part E0467-P02 is 2850 x 591 mm, which does not fit the listed MFC18-OAK sheet of 2800 x 2070 mm. Re-nest the part or check the chosen sheet before cutting."}
+{"id": 36, "text": "Part E0273-P04 is 2850 x 379 mm, which does not fit the listed MFC18-WHT sheet of 2800 x 2070 mm. Re-nest the part or check the chosen sheet before cutting."}
+{"id": 37, "text": "Part E0446-P07 is 2490 x 219 mm, which does not fit the listed MDF18 sheet of 2440 x 1220 mm. Re-nest the part or check the chosen sheet before cutting."}
+{"id": 38, "text": "Part E0277-P09 is 2850 x 269 mm, which does not fit the listed MFC18-WHT sheet of 2800 x 2070 mm. Re-nest the part or check the chosen sheet before cutting."}
+{"id": 39, "text": "Part E0285-P02 is 1249 x 342 mm, which does not fit the listed PLY15-BIR sheet of 2440 x 1220 mm. Re-nest the part or check the chosen sheet before cutting."}
+{"id": 40, "text": "Part E0283-P01 is marked grain W in the BOM, but the drawing grain marker shows L. Correct the grain in the BOM or the drawing before cutting."}
+{"id": 41, "text": "Part E0454-P03 is marked grain W in the BOM, but the drawing grain marker shows L. Correct the grain in the BOM or the drawing before cutting."}
+{"id": 42, "text": "Part E0291-P04 is marked grain W in the BOM, but the drawing grain marker shows L. Correct the grain in the BOM or the drawing before cutting."}
+{"id": 43, "text": "Part E0480-P04 is marked grain W in the BOM, but the drawing grain marker shows L. Correct the grain in the BOM or the drawing before cutting."}
+{"id": 44, "text": "Part E0298-P02 is marked grain W in the BOM, but the drawing grain marker shows L. Correct the grain in the BOM or the drawing before cutting."}
+{"id": 45, "text": "Part E0463-P04 is marked grain W in the BOM, but the drawing grain marker shows L. Correct the grain in the BOM or the drawing before cutting."}
+{"id": 46, "text": "Part E0290-P07 is marked grain W in the BOM, but the drawing grain marker shows L. Correct the grain in the BOM or the drawing before cutting."}
+{"id": 47, "text": "Part E0458-P08 is marked grain W in the BOM, but the drawing grain marker shows L. Correct the grain in the BOM or the drawing before cutting."}
+{"id": 48, "text": "The router path for part E0596-P06 does not reach the far or near edges of its outline, so the cut would come out undersize or shifted. Hold the part and have the toolpath regenerated from the drawing before cutting."}
+{"id": 49, "text": "The router path for part E0339-P05 runs outside the outline plus router radius and does not reach the near edges. Hold the part and have the toolpath regenerated from the drawing before cutting."}
+{"id": 50, "text": "The router path for part E0380-P05 runs well outside the outline plus router radius. Hold the part and have the toolpath regenerated from the drawing before cutting."}
+{"id": 51, "text": "The router path for part E0324-P06 runs outside the outline plus router radius and does not reach the near edges. Hold the part and have the toolpath regenerated from the drawing before cutting."}
+{"id": 52, "text": "The router path for part E0465-P01 runs well outside the outline plus router radius. Hold the part and have the toolpath regenerated from the drawing before cutting."}
+{"id": 53, "text": "The router path for part E0461-P09 runs well outside the outline plus router radius. Hold the part and have the toolpath regenerated from the drawing before cutting."}
+{"id": 54, "text": "The router path for part E0597-P01 does not reach the far or near edges of its outline, so the cut would come out undersize or shifted. Hold the part and have the toolpath regenerated from the drawing before cutting."}
+{"id": 55, "text": "The router path for part E0592-P02 does not reach the far or near edges of its outline, so the cut would come out undersize or shifted. Hold the part and have the toolpath regenerated from the drawing before cutting."}
+{"id": 56, "text": "The drill program for part E0361-P01 has a hit at (32512.000, 939.800) that matches no hole on the drawing. Do not drill this part until the program is checked against the drawing."}
+{"id": 57, "text": "The drawing hole at (1056.000, 37.000) on part E0374-P01 has no matching drill hit in the G-code. Do not drill this part until the program is checked against the drawing."}
+{"id": 58, "text": "The drill program for part E0379-P02 has a hit at (29260.800, 8077.200) that matches no hole on the drawing. Do not drill this part until the program is checked against the drawing."}
+{"id": 59, "text": "The drill program for part E0379-P02 has a hit at (17068.800, 939.800) that matches no hole on the drawing. Do not drill this part until the program is checked against the drawing."}
+{"id": 60, "text": "The drawing hole at (320.000, 37.000) on part E0379-P02 has no matching drill hit in the G-code. Do not drill this part until the program is checked against the drawing."}
+{"id": 61, "text": "The drill program for part E0361-P01 has a hit at (33324.800, 12649.200) that matches no hole on the drawing. Do not drill this part until the program is checked against the drawing."}
+{"id": 62, "text": "The drill program for part E0374-P01 has a hit at (17881.600, 939.800) that matches no hole on the drawing. Do not drill this part until the program is checked against the drawing."}
+{"id": 63, "text": "The drawing hole at (864.000, 37.000) on part E0379-P02 has no matching drill hit in the G-code. Do not drill this part until the program is checked against the drawing."}
+{"id": 64, "text": "On part E0379-P02 a drill at (34137.600, 8077.200) goes 304.8 mm deep, past the 18 mm board. Do not drill this part until the drill depth in the program is corrected."}
+{"id": 65, "text": "On part E0375-P02 a drill at (4876.800, 9982.200) goes 304.8 mm deep, past the 18 mm board. Do not drill this part until the drill depth in the program is corrected."}
+{"id": 66, "text": "On part E0373-P01 a drill at (18694.400, 13944.600) goes 304.8 mm deep, past the 18 mm board. Do not drill this part until the drill depth in the program is corrected."}
+{"id": 67, "text": "On part E0379-P02 a drill at (11379.200, 939.800) goes 304.8 mm deep, past the 18 mm board. Do not drill this part until the drill depth in the program is corrected."}
+{"id": 68, "text": "On part E0366-P01 a drill at (47142.400, 7975.600) goes 304.8 mm deep, past the 18 mm board. Do not drill this part until the drill depth in the program is corrected."}
+{"id": 69, "text": "On part E0374-P01 a drill at (16256.000, 939.800) goes 304.8 mm deep, past the 15 mm board. Do not drill this part until the drill depth in the program is corrected."}
+{"id": 70, "text": "On part E0379-P02 a drill at (4064.000, 8077.200) goes 304.8 mm deep, past the 18 mm board. Do not drill this part until the drill depth in the program is corrected."}
+{"id": 71, "text": "On part E0375-P02 a drill at (11379.200, 939.800) goes 304.8 mm deep, past the 18 mm board. Do not drill this part until the drill depth in the program is corrected."}
+{"id": 72, "text": "Part E0602-P02 has a 5 mm drill programmed for a hole drawn at 0.19685 mm at (3.937, 2.717). Check the tool in the program against the drawn hole before running the machine."}
+{"id": 73, "text": "Part E0602-P02 has a 5 mm drill programmed for a hole drawn at 0.19685 mm at (11.339, 1.457). Check the tool in the program against the drawn hole before running the machine."}
+{"id": 74, "text": "Part E0424-P08 has a 5 mm drill programmed for a hole drawn at 35 mm at (1981.000, 296.500). Check the tool in the program against the drawn hole before running the machine."}
+{"id": 75, "text": "Part E0608-P02 has a 5 mm drill programmed for a hole drawn at 0.19685 mm at (32.756, 15.197). Check the tool in the program against the drawn hole before running the machine."}
+{"id": 76, "text": "Part E0434-P02 has a 35 mm tool programmed for a hole drawn at 5 mm at (160.000, 37.000). Check the tool in the program against the drawn hole before running the machine."}
+{"id": 77, "text": "Part E0428-P02 has a 10 mm tool programmed for a hole drawn at 5 mm at (1408.000, 495.000). Check the tool in the program against the drawn hole before running the machine."}
+{"id": 78, "text": "Part E0425-P01 has a 10 mm tool programmed for a hole drawn at 5 mm at (1632.000, 37.000). Check the tool in the program against the drawn hole before running the machine."}
+{"id": 79, "text": "Part E0603-P01 has a 5 mm drill programmed for a hole drawn at 0.19685 mm at (64.252, 10.827). Check the tool in the program against the drawn hole before running the machine."}
+{"id": 80, "text": "Part E0365-P05 has a cut depth of 88.9 mm, which is beyond the machine maximum of 40 mm. Do not run this program until the cut depth is corrected."}
+{"id": 81, "text": "Part E0473-P05 has a cut depth of 88.9 mm, which is beyond the machine maximum of 40 mm. Do not run this program until the cut depth is corrected."}
+{"id": 82, "text": "Part E0379-P02 has 116 positions outside the 3100 x 1600 mm bed, starting at (0.000, -101.600). Do not run this program until the positions are corrected."}
+{"id": 83, "text": "Part E0452-P04 has 14 positions outside the 3100 x 1600 mm bed, starting at (0.000, -101.600). Do not run this program until the positions are corrected."}
+{"id": 84, "text": "Part E0367-P02 has 32 positions outside the 3100 x 1600 mm bed, starting at (0.000, -101.600). Do not run this program until the positions are corrected."}
+{"id": 85, "text": "Part E0452-P04 has a cut depth of 469.9 mm, which is beyond the machine maximum of 40 mm. Do not run this program until the cut depth is corrected."}
+{"id": 86, "text": "Part E0370-P03 has a router depth of 469.9 mm, beyond the MFC18-WHT thickness of 18 mm plus 1 mm spoilboard. Do not run this program until the router depth is corrected."}
+{"id": 87, "text": "Part E0366-P01 has 134 positions outside the 3100 x 1600 mm bed, starting at (0.000, -101.600). Do not run this program until the positions are corrected."}
+{"id": 88, "text": "Part E0452-P04 has a feed of 152400 mm/min on T1, above the tool maximum of 9000 mm/min. Lower the feed in the program to the tool limit before running."}
+{"id": 89, "text": "Part E0461-P09 has a feed of 25400 mm/min on T35, above the tool maximum of 2000 mm/min. Lower the feed in the program to the tool limit before running."}
+{"id": 90, "text": "Part E0375-P02 has a feed of 38100 mm/min on T8, above the tool maximum of 3000 mm/min. Lower the feed in the program to the tool limit before running."}
+{"id": 91, "text": "Part E0461-P09 has a feed of 152400 mm/min on T1, above the tool maximum of 9000 mm/min. Lower the feed in the program to the tool limit before running."}
+{"id": 92, "text": "Part E0376-P03 has a feed of 152400 mm/min on T1, above the tool maximum of 9000 mm/min. Lower the feed in the program to the tool limit before running."}
+{"id": 93, "text": "Part E0465-P01 has a feed of 152400 mm/min on T1, above the tool maximum of 9000 mm/min. Lower the feed in the program to the tool limit before running."}
+{"id": 94, "text": "Part E0378-P08 has a feed of 152400 mm/min on T1, above the tool maximum of 9000 mm/min. Lower the feed in the program to the tool limit before running."}
+{"id": 95, "text": "Part E0369-P01 has a feed of 38100 mm/min on T8, above the tool maximum of 3000 mm/min. Lower the feed in the program to the tool limit before running."}
+{"id": 96, "text": "Part E0560-P07 is on revision A for the drawing and BOM but revision B for the G-code. Confirm the current revision and bring all three files to the same revision before cutting."}
+{"id": 97, "text": "Part E0480-P05 is on revision B for the drawing and BOM but revision A for the G-code. Confirm the current revision and bring all three files to the same revision before cutting."}
+{"id": 98, "text": "Part E0567-P06 is on revision B for the drawing and BOM but revision C for the G-code. Confirm the current revision and bring all three files to the same revision before cutting."}
+{"id": 99, "text": "Part E0320-P03 is on revision B for the drawing but revision C for the BOM and G-code. Confirm the current revision and bring all three files to the same revision before cutting."}
+{"id": 100, "text": "Part E0570-P08 is on revision C for the drawing and BOM but revision D for the G-code. Confirm the current revision and bring all three files to the same revision before cutting."}
+{"id": 101, "text": "Part E0557-P03 is on revision B for the drawing and BOM but revision C for the G-code. Confirm the current revision and bring all three files to the same revision before cutting."}
+{"id": 102, "text": "Part E0555-P02 is on revision B for the drawing and BOM but revision C for the G-code. Confirm the current revision and bring all three files to the same revision before cutting."}
+{"id": 103, "text": "Part E0569-P05 is on revision C for the drawing and BOM but revision D for the G-code. Confirm the current revision and bring all three files to the same revision before cutting."}
+{"id": 104, "text": "Part E0394-P09 has edge L2 banded in ABS1 on the drawing but PVC05 in the BOM. Check the edging on the drawing and BOM and mark the correct banding before edging."}
+{"id": 105, "text": "Part E0387-P01 has edge L1 banded in ABS1 on the drawing but PVC05 in the BOM. Check the edging on the drawing and BOM and mark the correct banding before edging."}
+{"id": 106, "text": "Part E0390-P01 has edge L1 banded in ABS1 on the drawing but no banding in the BOM. Check the edging on the drawing and BOM and mark the correct banding before edging."}
+{"id": 107, "text": "Part E0389-P04 has edge L1 banded in ABS2 on the drawing but PVC05 in the BOM. Check the edging on the drawing and BOM and mark the correct banding before edging."}
+{"id": 108, "text": "Part E0381-P04 has edge L1 banded in PVC05 on the drawing but no banding in the BOM. Check the edging on the drawing and BOM and mark the correct banding before edging."}
+{"id": 109, "text": "Part E0382-P08 has edge L1 banded in PVC05 on the drawing but no banding in the BOM. Check the edging on the drawing and BOM and mark the correct banding before edging."}
+{"id": 110, "text": "Part E0385-P08 has edge W2 banded in PVC05 on the drawing but no banding in the BOM. Check the edging on the drawing and BOM and mark the correct banding before edging."}
+{"id": 111, "text": "Part E0395-P06 has edge L1 banded in ABS1 on the drawing but PVC05 in the BOM. Check the edging on the drawing and BOM and mark the correct banding before edging."}

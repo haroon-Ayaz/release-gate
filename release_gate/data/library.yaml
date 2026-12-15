@@ -1,0 +1,88 @@
+# Synthetic machine/material library for release-gate. Not real shop data.
+materials:
+  MFC18-WHT:
+    name: Melamine faced chipboard 18mm white
+    thickness_mm: 18
+    sheet_length_mm: 2800
+    sheet_width_mm: 2070
+    grained: false
+  MFC18-OAK:
+    name: Melamine faced chipboard 18mm oak
+    thickness_mm: 18
+    sheet_length_mm: 2800
+    sheet_width_mm: 2070
+    grained: true
+  MDF18:
+    name: MDF 18mm
+    thickness_mm: 18
+    sheet_length_mm: 2440
+    sheet_width_mm: 1220
+    grained: false
+  MDF12:
+    name: MDF 12mm
+    thickness_mm: 12
+    sheet_length_mm: 2440
+    sheet_width_mm: 1220
+    grained: false
+  PLY15-BIR:
+    name: Birch plywood 15mm
+    thickness_mm: 15
+    sheet_length_mm: 2440
+    sheet_width_mm: 1220
+    grained: true
+  HDF3:
+    name: Hardboard back 3mm
+    thickness_mm: 3
+    sheet_length_mm: 2440
+    sheet_width_mm: 1220
+    grained: false
+
+tools:
+  1:
+    tool_no: 1
+    kind: router
+    diameter_mm: 8
+    max_feed_mm_min: 9000
+    max_depth_mm: 30
+  2:
+    tool_no: 2
+    kind: router
+    diameter_mm: 12
+    max_feed_mm_min: 9000
+    max_depth_mm: 30
+  5:
+    tool_no: 5
+    kind: drill
+    diameter_mm: 5
+    max_feed_mm_min: 3000
+    max_depth_mm: 35
+  8:
+    tool_no: 8
+    kind: drill
+    diameter_mm: 8
+    max_feed_mm_min: 3000
+    max_depth_mm: 35
+  10:
+    tool_no: 10
+    kind: drill
+    diameter_mm: 10
+    max_feed_mm_min: 3000
+    max_depth_mm: 35
+  35:
+    tool_no: 35
+    kind: drill
+    diameter_mm: 35
+    max_feed_mm_min: 2000
+    max_depth_mm: 14
+
+machine:
+  name: SYNTH-CNC-01
+  bed_x_mm: 3100
+  bed_y_mm: 1600
+  max_z_depth_mm: 40
+  safe_z_mm: 20
+
+edge_bands:
+  - ABS1
+  - ABS2
+  - PVC05
